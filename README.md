@@ -40,7 +40,7 @@ También me interesa la creación de videojuegos: imaginar proyectos, descubrir 
 │  [OK] Redes y administración                 │
 │  [OK] Bases de datos y programación          │
 │  [OK] Desarrollo y creación de videojuegos   │
-│  [OK] Impresión y modelado 3D                 │
+│  [OK] Impresión y modelado 3D                │
 └──────────────────────────────────────────────┘
 ```
 
