@@ -5,7 +5,7 @@
 
 <br>
 
-<a href="[https://www.linkedin.com/in/fernando-salas-curiel-9717b1342/]">
+<a href="https://www.linkedin.com/in/fernando-salas-curiel-9717b1342/">
   <img src="https://img.shields.io/badge/CONÓCEME-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conóceme en LinkedIn">
 </a>
 &nbsp;
