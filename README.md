@@ -1,49 +1,124 @@
+
 <div align="center">
-  <img src="img/matrix-banner.svg" alt="Banner verde estilo Matrix" width="100%">
 
-  # `> HOLA, SOY FERNANDO JESUS SALAS CURIEL`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:14213D,100:5B2EFF&height=220&section=header&text=FERNANDO%20JESUS%20SALAS%20CURIEL&fontSize=28&fontColor=FFFFFF&fontAlignY=38&desc=GAMING%20%7C%20TECHNOLOGY%20%7C%20DEVELOPMENT&descAlignY=58&descSize=14&animation=fadeIn" width="100%" alt="Cabecera de Fernando">
 
-  **`[ SISTEMA INICIADO ]`** · `Entusiasta de los videojuegos` · `Jugando en PC`
+<br>
 
-  [Conoceme](https://www.linkedin.com/feed/)
+<a href="https://www.linkedin.com/feed/">
+  <img src="https://img.shields.io/badge/CONÓCEME-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conóceme en LinkedIn">
+</a>
+&nbsp;
+<a href="https://github.com/">
+  <img src="https://img.shields.io/badge/MI_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=42D9FF&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;Apasionado+por+la+tecnolog%C3%ADa;PC+Gaming+%7C+Hardware+%7C+Linux;Aprendiendo%2C+experimentando+y+creando" alt="Texto animado">
+
 </div>
 
 ---
 
-## `> SOBRE MÍ`
+## 👨‍💻 SOBRE MÍ
 
-Me gusta jugar en **PC** y soy un **entusiasta de la creación de videojuegos**: me interesa imaginar ideas, diseñar mundos y descubrir cómo se convierten en experiencias interactivas.
+¡Buenas! Soy **Fernando Jesús Salas Curiel**.
+
+Me apasiona la informática, el mundo del PC y la tecnología. Me gusta descubrir cómo funcionan las cosas, montar y configurar equipos, experimentar con sistemas operativos y aprender nuevas herramientas.
+
+También me interesa la creación de videojuegos: imaginar proyectos, descubrir cómo se desarrollan y todo lo que hay detrás de una experiencia interactiva.
 
 ```text
-> cargar_pasiones()
-[ OK ] Gaming en PC
-[ OK ] Entusiasmo por la creación de videojuegos
-[ OK ] Aprender y crear cosas nuevas
+┌──────────────────────────────────────────────┐
+│  USER: FERNANDO                              │
+│  STATUS: LEARNING / CREATING                 │
+│                                              │
+│  [OK] PC Gaming                              │
+│  [OK] Hardware y componentes                 │
+│  [OK] Linux y sistemas operativos            │
+│  [OK] Redes y administración                 │
+│  [OK] Bases de datos y programación          │
+│  [OK] Desarrollo y creación de videojuegos   │
+│  [OK] Impresión y modelado 3D                 │
+└──────────────────────────────────────────────┘
 ```
 
-<div align="center">
-  <img src="img/game-dev.svg" alt="Ilustración original de desarrollo de videojuegos" width="540">
-  <br>
-  <img src="img/coding-games.gif" alt="Animación de píxeles y código para crear videojuegos" width="420">
-</div>
-
-## `> JUEGO FAVORITO: BATTLEFIELD 6`
-
-Me gusta **Battlefield 6**, especialmente su acción a gran escala y los escenarios destructibles.
+## 🎮 GAMING ZONE
 
 <div align="center">
-  <img src="img/battlefield6.svg" alt="Ilustración fan-made inspirada en escenarios de combate y destrucción" width="540">
-  <br>
-  <img src="img/battlefield-destruction.gif" alt="Animación conceptual de un edificio que se derrumba" width="420">
-  <p><sub>Ilustración y animación originales, hechas para este perfil; no son imágenes ni gameplay oficial de Battlefield 6.</sub></p>
+
+<img src="https://drop-assets.ea.com/images/1ePAiM70Zr7mODmQ70XloH/4b918a4bee96b383e66e94afcd389304/BF6-S1-Trailer-Thumbnail-16x9.jpg?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.234375%2CyPosition%3D0.5305555555555556" width="85%" alt="Battlefield 6 - escena de combate">
+
+### 🔥 BATTLEFIELD 6
+
+**Destrucción, acción a gran escala y combates intensos.**
+
+Uno de mis juegos favoritos. Me encanta especialmente la ambientación, los escenarios destructibles y la experiencia de jugar en PC.
+
+<a href="https://www.ea.com/games/battlefield/battlefield-6/features/bf6-media-hub">
+  <img src="https://img.shields.io/badge/VER_BATTLEFIELD_6-FF6B00?style=for-the-badge&logo=ea&logoColor=white" alt="Ver Battlefield 6">
+</a>
+
 </div>
 
-Más información del juego en el <a href="https://www.ea.com/games/battlefield/battlefield-6">sitio oficial de Battlefield 6</a>.
+## 🖥️ MI SETUP
+
+Me gusta el hardware, investigar componentes y sacar el máximo rendimiento posible al PC.
+
+<div align="center">
+
+| COMPONENTE | CONFIGURACIÓN |
+|:---:|:---|
+| 🧠 CPU | AMD Ryzen 7 9800X3D |
+| 🎮 GPU | NVIDIA GeForce RTX 2070 |
+| 💾 RAM | 16 GB DDR5 |
+| 🖥️ SISTEMA | Windows / Linux |
+
+</div>
+
+## ⚙️ TECNOLOGÍAS Y ÁREAS QUE ME INTERESAN
+
+<div align="center">
+
+### 🐧 Sistemas operativos
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Linux, Ubuntu y Windows">
+
+### 🌐 Redes y administración
+<img src="https://skillicons.dev/icons?i=cisco" alt="Cisco">
+
+### 💻 Desarrollo y programación
+<img src="https://skillicons.dev/icons?i=html,css,python,git,github,vscode" alt="Tecnologías de desarrollo">
+
+### 🗄️ Bases de datos
+<img src="https://skillicons.dev/icons?i=mysql" alt="Bases de datos">
+
+</div>
+
+También estoy trabajando con:
+
+- **Cisco Packet Tracer:** direccionamiento IP, subnetting, VLSM y configuración de routers.
+- **Ubuntu:** terminal, comandos, filtros de texto y administración.
+- **SQL:** creación de tablas, claves primarias y foráneas y relaciones entre entidades.
+- **Markdown y GitHub:** documentación, proyectos y organización de apuntes.
+- **Modelado e impresión 3D:** diseño de piezas y objetos personalizados.
+
+## 🚀 OBJETIVO
+
+Seguir aprendiendo, mejorar mis conocimientos de informática y desarrollar proyectos propios.
+
+Me gusta experimentar, resolver problemas y entender cómo funciona la tecnología por dentro.
 
 ---
 
 <div align="center">
-  <code>01001000 01100001 01110000 01110000 01111001 00100000 01100111 01100001 01101101 01101001 01101110 01100111</code>
-  <br>
-  <sub>FIN DE LA TRANSMISIÓN // NOS VEMOS EN EL JUEGO</sub>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=KEEP+LEARNING.;KEEP+BUILDING.;KEEP+GAMING.+%F0%9F%8E%AE" alt="Keep learning, building and gaming">
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B2EFF,50:14213D,100:080B16&height=110&section=footer" width="100%" alt="Pie de página">
+
+<sub>© Fernando Jesús Salas Curiel · 2026</sub>
+
 </div>
