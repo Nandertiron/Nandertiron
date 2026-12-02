@@ -48,7 +48,9 @@ También me interesa la creación de videojuegos: imaginar proyectos, descubrir 
 
 <div align="center">
 
-<img src="https://drop-assets.ea.com/images/1ePAiM70Zr7mODmQ70XloH/4b918a4bee96b383e66e94afcd389304/BF6-S1-Trailer-Thumbnail-16x9.jpg?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.234375%2CyPosition%3D0.5305555555555556" width="85%" alt="Battlefield 6 - escena de combate">
+<img src="https://imagenes.hobbyconsolas.com/files/image_640_auto/uploads/imagenes/2025/08/20/6904a3cd303d3.jpeg" width="85%" alt="Battlefield 6 - escena de combate">
+
+<img src="https://gaming-cdn.com/images/news/articles/19090/cover/1000x563/battlefield-6-presenta-su-hoja-de-ruta-para-el-ano-que-viene-cover69e207c97fc3b.jpg" width="85%" alt="Battlefield 6 - escena de combate">
 
 ### 🔥 BATTLEFIELD 6
 
@@ -77,31 +79,45 @@ Me gusta el hardware, investigar componentes y sacar el máximo rendimiento posi
 
 </div>
 
+
 ## ⚙️ TECNOLOGÍAS Y ÁREAS QUE ME INTERESAN
 
 <div align="center">
 
-### 🐧 Sistemas operativos
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Linux, Ubuntu y Windows">
+### 🐧 SISTEMAS OPERATIVOS
 
-### 🌐 Redes y administración
-<img src="https://skillicons.dev/icons?i=cisco" alt="Cisco">
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux"></a>
+<a href="https://ubuntu.com/"><img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu"></a>
+<a href="https://www.microsoft.com/windows"><img src="https://skillicons.dev/icons?i=windows" alt="Windows"></a>
 
-### 💻 Desarrollo y programación
-<img src="https://skillicons.dev/icons?i=html,css,python,git,github,vscode" alt="Tecnologías de desarrollo">
+### 🌐 REDES Y ADMINISTRACIÓN
 
-### 🗄️ Bases de datos
-<img src="https://skillicons.dev/icons?i=mysql" alt="Bases de datos">
+<a href="https://www.netacad.com/courses/packet-tracer"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="48" alt="Cisco"></a>
+
+### 💻 PROGRAMACIÓN Y DESARROLLO
+
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python"></a>
+<a href="https://developer.mozilla.org/es/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML"></a>
+<a href="https://developer.mozilla.org/es/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS"></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git"></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code"></a>
+
+### 🗄️ BASES DE DATOS
+
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"></a>
 
 </div>
 
-También estoy trabajando con:
+**Otras áreas que me interesan:**
 
-- **Cisco Packet Tracer:** direccionamiento IP, subnetting, VLSM y configuración de routers.
-- **Ubuntu:** terminal, comandos, filtros de texto y administración.
-- **SQL:** creación de tablas, claves primarias y foráneas y relaciones entre entidades.
-- **Markdown y GitHub:** documentación, proyectos y organización de apuntes.
-- **Modelado e impresión 3D:** diseño de piezas y objetos personalizados.
+- 🖧 **Redes:** subnetting, VLSM, IPv4, IPv6 y configuración de routers.
+- 🐧 **Linux:** Ubuntu, terminal, comandos y administración.
+- 🗃️ **Bases de datos:** SQL, tablas y relaciones.
+- 🎮 **Gaming y hardware:** componentes, rendimiento y configuración de PC.
+- 🧊 **Modelado 3D:** diseño e impresión de piezas.
+- 🎨 **Desarrollo de videojuegos:** creatividad y experiencias interactivas.
+
 
 ## 🚀 OBJETIVO
 
